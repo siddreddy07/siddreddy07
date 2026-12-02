@@ -1,275 +1,281 @@
- <div align="center">
+<table>
+<tr>
+<td width="200" align="center" valign="middle">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:020617,35:1E1B4B,70:4C1D95,100:0E7490&height=250&section=header&text=N%20SIDDHARTH%20REDDY&fontSize=50&fontColor=FFFFFF&fontAlignY=36&desc=FULL%20STACK%20DEVELOPER%20%7C%20BACKEND%20SYSTEMS%20%7C%20AI%20APPLICATIONS&descSize=15&descAlignY=58&descColor=A5B4FC&animation=twinkling" width="100%" />
+<img src="https://images.weserv.nl/?url=github.com/siddreddy07.png&w=240&h=240&fit=cover&mask=circle" width="170" alt="Siddharth" />
 
-<a href="https://git.io/typing-svg">
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=17&duration=2800&pause=800&color=A5B4FC&center=true&vCenter=true&width=750&height=45&lines=Building+products%2C+not+just+projects.;Backend-first.+Full-stack+by+design.;AI+agents+%C2%B7+RAG+%C2%B7+Browser+Automation;Developer+tools+%C2%B7+SDKs+%C2%B7+APIs" alt="Typing SVG" />
-</a>
+</td>
+<td valign="middle">
+
+# Siddharth Reddy
+
+**Backend-first full stack developer** &nbsp;·&nbsp; Backend systems · AI applications
+
+Full stack developer working in **TypeScript, Node.js, React, Next.js, PostgreSQL and MongoDB**, with a steady pull toward RAG, agents (LangChain and LangGraph) and developer tooling. Two internships, seven shipped products, one package on npm.
+
+<img src="https://img.shields.io/badge/Open_to-full--time_roles-65744a?style=flat-square&labelColor=1c1917" alt="Open to full-time roles" /> <img src="https://img.shields.io/badge/Based_in-Visakhapatnam,_India-44403c?style=flat-square&labelColor=1c1917" alt="Visakhapatnam, India" />
+
+<a href="https://siddharth-portfolio-delta.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-9a3412?style=for-the-badge&logo=vercel&logoColor=fafaf9" alt="Portfolio" /></a> <a href="https://www.linkedin.com/in/n-siddharth-reddy/"><img src="https://img.shields.io/badge/LinkedIn-44403c?style=for-the-badge&logo=linkedin&logoColor=fafaf9" alt="LinkedIn" /></a> <a href="mailto:siddharthreddy627@gmail.com"><img src="https://img.shields.io/badge/Email-44403c?style=for-the-badge&logo=gmail&logoColor=fafaf9" alt="Email" /></a> <a href="https://www.npmjs.com/package/dbsmash"><img src="https://img.shields.io/badge/npm-dbsmash-44403c?style=for-the-badge&logo=npm&logoColor=fafaf9" alt="npm" /></a>
+
+</td>
+</tr>
+</table>
 
 <br/>
 
-<a href="https://siddharth-portfolio-delta.vercel.app/"><img src="https://img.shields.io/badge/PORTFOLIO-6D28D9?style=for-the-badge&logo=vercel&logoColor=white" /></a>
-<a href="https://www.linkedin.com/in/n-siddharth-reddy/"><img src="https://img.shields.io/badge/LINKEDIN-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
-<a href="mailto:siddharthreddy627@gmail.com"><img src="https://img.shields.io/badge/EMAIL-0E7490?style=for-the-badge&logo=gmail&logoColor=white" /></a>
-<a href="https://www.npmjs.com/package/dbsmash"><img src="https://img.shields.io/badge/NPM-dbsmash-CB3837?style=for-the-badge&logo=npm&logoColor=white" /></a>
+<table align="center">
+<tr>
+<td align="center" width="25%"><h1>07</h1><sub><b>PRODUCTS SHIPPED</b></sub></td>
+<td align="center" width="25%"><h1>02</h1><sub><b>ENGINEERING INTERNSHIPS</b></sub></td>
+<td align="center" width="25%"><h1>01</h1><sub><b>PACKAGE ON NPM</b></sub></td>
+<td align="center" width="25%"><h1>7.99</h1><sub><b>B.TECH CGPA</b></sub></td>
+</tr>
+</table>
 
-<br/><br/>
+<br/>
 
-<img src="https://komarev.com/ghpvc/?username=siddreddy07&style=for-the-badge&color=6D28D9&label=PROFILE+VIEWS" />
+> ### *"I build backend-heavy products that put AI to practical use, and I like shipping them properly."*
 
-</div>
+Voice billing for small shops. Chat that answers only from your own content. Agents that ask before they act. Form builders clients actually brand. TypeScript, Node.js, React, Next.js, PostgreSQL and MongoDB are home turf; RAG, agents and developer tooling are where I keep pushing.
 
----
+<br/>
 
-## ◈ ABOUT
-
-Full Stack Developer focused on **backend development, web applications, and AI-powered products**.
-
-I work primarily with TypeScript, Node.js, React, Next.js, PostgreSQL and MongoDB. My recent projects explore browser automation, AI agents, retrieval systems, developer tooling and reusable SDKs.
-
-I've worked across two engineering internships and independently built and shipped multiple products.
+### <img src="https://img.shields.io/badge/01-SELECTED%20WORK-9a3412?style=for-the-badge&labelColor=1c1917" alt="01 SELECTED WORK" /> &nbsp;<sub><i>7 products · built and shipped 2024 – 2026</i></sub>
 
 ---
 
-## ◈ PROJECTS
+<br/>
 
-<div align="center">
+<img src="https://img.shields.io/badge/01_·_FLAGSHIP-9a3412?style=for-the-badge&labelColor=1c1917" alt="" />
 
-### SELECTED WORKS · 2024 — 2026
+### 🎙️ BolBhai: voice-first billing for small shops
 
-</div>
+Shopkeepers **speak** an order. Speech-to-text converts it and a **LangGraph agent** matches each item to stock. Stock updates and khata (credit) tracking are built in, payments are confirmed on the server, and a paid bill **locks against edits**.
+
+<img src="https://skillicons.dev/icons?i=nodejs,express,react&theme=light" alt="" /> &nbsp; <sub>LangGraph · Speech-to-Text · Payments</sub>
+
+**[Live demo ↗](https://bolbhai-kappa.vercel.app)** &nbsp;·&nbsp; **[Source ↗](https://github.com/siddreddy07/bolbhai)**
+
+<br/>
 
 <table>
 <tr>
 <td width="50%" valign="top">
 
-### 🌐 Auto Browse
+<img src="https://img.shields.io/badge/02_·_FORMS-65744a?style=for-the-badge&labelColor=1c1917" alt="" />
 
-**AI Browser Automation Platform**
+### 📝 Formly
+Drag-and-drop forms that **match the client's brand**. Multi-page, conditional logic, share by 4-digit code or closing date, CSV export, per-page drop-off analytics.
 
-<a href="https://auto-browse-seven.vercel.app/"><img src="https://img.shields.io/badge/LIVE-6D28D9?style=flat-square&logo=vercel&logoColor=white" /></a>
-<a href="https://github.com/siddreddy07/auto-browse"><img src="https://img.shields.io/badge/SOURCE-181717?style=flat-square&logo=github&logoColor=white" /></a>
+<img src="https://skillicons.dev/icons?i=nextjs,express,redis&theme=light" alt="" />
 
-A visual workflow engine that turns browser tasks into executable graphs.
-
-- Visual workflow builder using React Flow
-- Browser execution through Stagehand and Browserbase
-- Trigger.dev-based orchestration
-- Output-to-input token piping between steps
-- Replayable browser sessions
-
-`Next.js` `React Flow` `Stagehand` `Browserbase` `Trigger.dev` `Neon` `Drizzle` `Clerk` `Liveblocks`
+**[Source ↗](https://github.com/siddreddy07)**
 
 </td>
 <td width="50%" valign="top">
+
+<img src="https://img.shields.io/badge/03_·_AI_SDK-b45309?style=for-the-badge&labelColor=1c1917" alt="" />
 
 ### ⚡ BSDK
+A chat widget any site can embed. Answers **only from that site's own pages and documents**, streamed live via Pinecone vector search.
 
-**Embeddable AI Chat SDK**
+<img src="https://skillicons.dev/icons?i=ts,react,cloudflare&theme=light" alt="" />
 
-<a href="https://bsdk.siddharthreddy627.workers.dev"><img src="https://img.shields.io/badge/LIVE-6D28D9?style=flat-square&logo=cloudflare&logoColor=white" /></a>
-<a href="https://bsdk.siddharthreddy627.workers.dev/try"><img src="https://img.shields.io/badge/PLAYGROUND-0E7490?style=flat-square&logo=googlechrome&logoColor=white" /></a>
-<a href="https://github.com/siddreddy07/BSDK"><img src="https://img.shields.io/badge/SOURCE-181717?style=flat-square&logo=github&logoColor=white" /></a>
-
-A drop-in chat widget that answers website visitors using the website's own content.
-
-- Document ingestion and knowledge retrieval
-- Streaming chat backend and runtime
-- Tool integrations and model provider flexibility
-- Monorepo with UI, server, CLI and playground packages
-
-`TypeScript` `React` `Node.js` `Vercel AI SDK` `Cohere` `Pinecone` `Cloudflare`
+**[Live ↗](https://bsdk.siddharthreddy627.workers.dev)** · **[Playground ↗](https://bsdk.siddharthreddy627.workers.dev/try)** · **[Source ↗](https://github.com/siddreddy07/BSDK)**
 
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
+
+<img src="https://img.shields.io/badge/04_·_RAG-9a3412?style=for-the-badge&labelColor=1c1917" alt="" />
 
 ### 🔎 SIFT
+Ask questions across **PDFs, images and web pages**. Every answer links back to its source, so you can verify instead of trust.
 
-**Multimodal AI Search**
+<img src="https://skillicons.dev/icons?i=nodejs&theme=light" alt="" /> &nbsp; <sub>LlamaIndex · Cohere · Pinecone</sub>
 
-<a href="https://github.com/siddreddy07/SIFT---AI-Search"><img src="https://img.shields.io/badge/SOURCE-181717?style=flat-square&logo=github&logoColor=white" /></a>
-
-A multimodal retrieval pipeline for searching and answering questions across PDFs, images and web content.
-
-- Content parsing and chunking
-- Embeddings and vector indexing
-- Metadata-aware retrieval
-- Source traceability in generated answers
-
-`Node.js` `LlamaIndex` `LlamaParse` `Cohere` `Pinecone`
+**[Source ↗](https://github.com/siddreddy07/SIFT---AI-Search)**
 
 </td>
 <td width="50%" valign="top">
 
+<img src="https://img.shields.io/badge/05_·_AGENT-65744a?style=for-the-badge&labelColor=1c1917" alt="" />
+
 ### 🦀 Mew-Claw
+A Telegram agent that edits files, runs commands, searches the web and calls APIs. **Risky actions wait for your approval.**
 
-**Tool-Using AI Agent**
+<img src="https://skillicons.dev/icons?i=nodejs,express&theme=light" alt="" /> &nbsp; <sub>Groq · Vercel AI SDK</sub>
 
-<a href="https://github.com/siddreddy07/Mew-Claw"><img src="https://img.shields.io/badge/SOURCE-181717?style=flat-square&logo=github&logoColor=white" /></a>
-
-A tool-using agent that can work across files, code, terminal commands, web search and external actions.
-
-- Dynamic tool selection
-- Human approval for sensitive operations
-- Explicit confirmation before terminal commands
-- Telegram bot integration
-
-`Node.js` `Express` `Groq` `Vercel AI SDK` `Telegram API`
+**[Source ↗](https://github.com/siddreddy07/Mew-Claw)**
 
 </td>
 </tr>
 <tr>
-<td colspan="2" valign="top">
+<td width="50%" valign="top">
+
+<img src="https://img.shields.io/badge/06_·_AUTOMATION-b45309?style=for-the-badge&labelColor=1c1917" alt="" />
+
+### 🌐 Auto Browse
+A visual workflow engine that turns **browser tasks into executable graphs**, with replayable sessions.
+
+<img src="https://skillicons.dev/icons?i=nextjs,react&theme=light" alt="" /> &nbsp; <sub>Stagehand · Trigger.dev</sub>
+
+**[Live ↗](https://auto-browse-seven.vercel.app/)** · **[Source ↗](https://github.com/siddreddy07/auto-browse)**
+
+</td>
+<td width="50%" valign="top">
+
+<img src="https://img.shields.io/badge/07_·_CLI-9a3412?style=for-the-badge&labelColor=1c1917" alt="" />
 
 ### 🧬 dbSmash
+Plain English in, **database schema out**. Mermaid diagrams, seed generation, init for MongoDB, Firestore and Supabase. Published on npm.
 
-**AI-Powered Database Design CLI**
+<img src="https://skillicons.dev/icons?i=nodejs,mongodb,firebase,supabase&theme=light" alt="" />
 
-<a href="https://www.npmjs.com/package/dbsmash"><img src="https://img.shields.io/badge/NPM-PUBLISHED-CB3837?style=flat-square&logo=npm&logoColor=white" /></a>
-<a href="https://github.com/siddreddy07"><img src="https://img.shields.io/badge/GITHUB-PROFILE-181717?style=flat-square&logo=github&logoColor=white" /></a>
-
-Turns plain-English application ideas into database schemas through an iterative conversation.
-
-- AI-assisted schema generation and refinement
-- Schema visualization using Mermaid
-- Model and seed generation
-- Database initialization across MongoDB, Firestore and Supabase
-
-`Node.js` `CLI` `LLM Tool Calling` `Mermaid` `MongoDB` `Firestore` `Supabase`
+**[npm ↗](https://www.npmjs.com/package/dbsmash)**
 
 </td>
 </tr>
 </table>
 
+<br/>
+
+### <img src="https://img.shields.io/badge/02-EXPERIENCE-9a3412?style=for-the-badge&labelColor=1c1917" alt="02 EXPERIENCE" /> &nbsp;<sub><i>two engineering internships</i></sub>
+
 ---
 
-## ◈ EXPERIENCE
+<br/>
+
+<img src="https://img.shields.io/badge/JAN_2025_→_MAY_2025-9a3412?style=flat-square&labelColor=1c1917" alt="" />
+
+### MERN Stack Developer Intern &nbsp;·&nbsp; [The Entrepreneurship Network](https://www.entrepreneurshipnetwork.net/)
+
+- Built **HRMS backend APIs** for employee onboarding and role-based access
+- Wrote one **shared validation layer** so bad input fails the same way on every endpoint
+- Shipped a React **cart, wishlist and product filters**
+
+<img src="https://skillicons.dev/icons?i=react,nodejs,express,mongodb&theme=light" alt="" />
+
+<br/>
+
+<img src="https://img.shields.io/badge/AUG_2024_→_OCT_2024-65744a?style=flat-square&labelColor=1c1917" alt="" />
+
+### Backend Developer Intern &nbsp;·&nbsp; [reaidy.io](https://www.reaidy.io/)
+
+- **Leaderboard API** with ranking computed inside MongoDB aggregations
+- Merged scheduling queries to **cut database round trips**
+- **httpOnly cookies + CSRF checks**, plus **Redis rate limiting**
+
+<img src="https://skillicons.dev/icons?i=nodejs,express,mongodb,redis&theme=light" alt="" />
+
+<br/>
+
+### <img src="https://img.shields.io/badge/03-TOOLBOX-9a3412?style=for-the-badge&labelColor=1c1917" alt="03 TOOLBOX" /> &nbsp;<sub><i>what I reach for</i></sub>
+
+---
+
+<br/>
+
+<div align="center">
+
+<img src="https://skillicons.dev/icons?i=ts,js,nodejs,express,react,nextjs,tailwind,postgres,mongodb,mysql,redis,prisma,supabase,firebase,docker,aws,cloudflare,vercel,git,postman&theme=light&perline=10" alt="Tech stack" />
+
+</div>
+
+<br/>
+
+<div align="center">
+
+<img src="https://img.shields.io/badge/LangChain-1c1917?style=for-the-badge&logo=langchain&logoColor=fafaf9" alt="LangChain" />
+<img src="https://img.shields.io/badge/LangGraph-9a3412?style=for-the-badge&logo=langgraph&logoColor=fafaf9" alt="LangGraph" />
+<img src="https://img.shields.io/badge/Vercel_AI_SDK-1c1917?style=for-the-badge&logo=vercel&logoColor=fafaf9" alt="Vercel AI SDK" />
+<img src="https://img.shields.io/badge/Pinecone-1c1917?style=for-the-badge&logoColor=fafaf9" alt="Pinecone" />
+<img src="https://img.shields.io/badge/Cohere-1c1917?style=for-the-badge&logoColor=fafaf9" alt="Cohere" />
+
+</div>
+
+<br/>
+
+| | |
+|---|---|
+| **AI** | RAG · Embeddings · Vector search · LangChain · LangGraph · Vercel AI SDK · Pinecone · Cohere |
+| **Backend** | REST · JWT · OAuth 2.0 · RBAC · Redis · BullMQ · WebSockets · Streaming |
+| **Data** | PostgreSQL · MongoDB · MySQL · Firestore · Supabase · Prisma · Drizzle |
+
+<br/>
+
+### <img src="https://img.shields.io/badge/04-ACTIVITY-9a3412?style=for-the-badge&labelColor=1c1917" alt="04 ACTIVITY" /> &nbsp;<sub><i>contributions on GitHub</i></sub>
+
+---
+
+<br/>
+
+<div align="center">
+
+<img width="92%" src="https://streak-stats.demolab.com?user=siddreddy07&theme=transparent&hide_border=true&background=1c1917&ring=c2410c&fire=d97706&currStreakLabel=d6d3d1&sideLabels=a8a29e&currStreakNum=fafaf9&sideNums=fafaf9&dates=78716c&stroke=44403c" alt="Streak" />
+
+<br/><br/>
+
+<img width="92%" src="https://ghchart.rshah.org/c2410c/siddreddy07" alt="Contributions" />
+
+</div>
+
+<br/>
+
+---
+
+<div align="center">
+
+# Got a problem worth building for?
+
+<sub>Backend that holds up. AI that earns its place. Shipped, not just started.</sub>
+
+</div>
+
+<br/>
 
 <table>
 <tr>
-<td width="30%">
+<td width="33%" valign="top" align="center">
 
-**MERN Stack Developer Intern**
+### 🚀
+**Join your team**
 
-[TEN](https://www.entrepreneurshipnetwork.net/)
-
-<sub>Jan 2025 – May 2025</sub>
-
-</td>
-<td>
-
-- Developed HRMS APIs for employee onboarding, role assignment and access control.
-- Built reusable request-validation middleware and standardized error handling.
-- Implemented shopping cart, wishlist and product filtering features in React.
-
-**Stack:** React · Node.js · Express · MongoDB
+Backend or full stack roles on products that ship, from APIs and auth to AI features.
 
 </td>
-</tr>
-<tr>
-<td width="30%">
+<td width="33%" valign="top" align="center">
 
-**Backend Developer Intern**
+### 🧠
+**Build with AI**
 
-[reaidy.io](https://www.reaidy.io/)
-
-<sub>Aug 2024 – Oct 2024</sub>
+RAG, agents and voice interfaces with proper retrieval, tool calling and human approval.
 
 </td>
-<td>
+<td width="33%" valign="top" align="center">
 
-- Built MongoDB aggregation pipelines for leaderboard ranking and sorting.
-- Optimized interview-scheduling queries to reduce database round trips.
-- Implemented HTTP-only cookie authentication, CSRF validation and Redis-backed rate limiting.
+### 🛠️
+**Make dev tools**
 
-**Stack:** Node.js · Express · MongoDB · Redis
+SDKs, CLIs and embeddable widgets other developers actually want to use.
 
 </td>
 </tr>
 </table>
 
----
-
-## ◈ TECH STACK
+<br/>
 
 <div align="center">
 
-**LANGUAGES**
-
-<img src="https://skillicons.dev/icons?i=ts,js&theme=dark" />
-
-**BACKEND & FRAMEWORKS**
-
-<img src="https://skillicons.dev/icons?i=nodejs,express&theme=dark" />
-
-**FRONTEND**
-
-<img src="https://skillicons.dev/icons?i=react,nextjs,tailwind,html,css&theme=dark" />
-
-**DATABASES & ORM**
-
-<img src="https://skillicons.dev/icons?i=postgres,mongodb,mysql,redis,prisma&theme=dark" />
-
-**INFRASTRUCTURE & TOOLS**
-
-<img src="https://skillicons.dev/icons?i=docker,aws,git,github,vercel,postman,npm&theme=dark" />
-
-</div>
-
-<details>
-<summary><b>Full technology breakdown</b></summary>
-
-| Category | Technologies |
-|---|---|
-| Languages | TypeScript, JavaScript |
-| Backend | Node.js, Express.js, REST APIs, JWT, OAuth 2.0, RBAC |
-| Architecture | Streaming, WebSockets, Middleware, API Design |
-| Queues & Caching | Redis, BullMQ |
-| Frontend | React, Next.js, Tailwind CSS, shadcn/ui |
-| Databases | PostgreSQL, MongoDB, MySQL |
-| ORMs | Prisma, Drizzle ORM |
-| AI Applications | RAG, Embeddings, Vector Search, Tool Calling, LangChain, Vercel AI SDK |
-| Vector Databases | Pinecone |
-| Cloud & DevOps | AWS, Docker, Cloudflare, Vercel |
-| Developer Tools | Git, GitHub, npm, pnpm, Postman |
-
-</details>
-
----
-
-## ◈ GITHUB ANALYTICS
-
-<div align="center">
-
-<img width="85%" src="https://streak-stats.demolab.com?user=siddreddy07&theme=transparent&hide_border=true&background=020617&ring=A78BFA&fire=22D3EE&currStreakLabel=A78BFA&sideLabels=C9D1D9&currStreakNum=FFFFFF&sideNums=FFFFFF&dates=64748B" />
+<a href="mailto:siddharthreddy627@gmail.com"><img src="https://img.shields.io/badge/START_A_CONVERSATION-9a3412?style=for-the-badge&logo=gmail&logoColor=fafaf9" alt="Start a conversation" /></a>
+<a href="https://www.linkedin.com/in/n-siddharth-reddy/"><img src="https://img.shields.io/badge/CONNECT-44403c?style=for-the-badge&logo=linkedin&logoColor=fafaf9" alt="Connect on LinkedIn" /></a>
+<a href="https://siddharth-portfolio-delta.vercel.app/"><img src="https://img.shields.io/badge/SEE_THE_PORTFOLIO-44403c?style=for-the-badge&logo=vercel&logoColor=fafaf9" alt="Portfolio" /></a>
 
 <br/><br/>
 
-</div>
-
-
----
-
-## ◈ EDUCATION
-
-**B.Tech — Computer Science and Engineering**
-
-Andhra University College of Engineering, Visakhapatnam
-
-`December 2021 – April 2025` · **CGPA: 7.99 / 10**
-
----
-
-<div align="center">
-
-<a href="https://siddharth-portfolio-delta.vercel.app/"><img src="https://img.shields.io/badge/EXPLORE_MY_WORK-6D28D9?style=for-the-badge&logo=vercel&logoColor=white" /></a>
-<a href="https://www.linkedin.com/in/n-siddharth-reddy/"><img src="https://img.shields.io/badge/CONNECT_ON_LINKEDIN-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
-<a href="mailto:siddharthreddy627@gmail.com"><img src="https://img.shields.io/badge/GET_IN_TOUCH-0E7490?style=for-the-badge&logo=gmail&logoColor=white" /></a>
-
-<br/><br/>
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0E7490,35:4C1D95,70:1E1B4B,100:020617&height=130&section=footer" width="100%" />
+```bash
+$ git commit -m "ready to ship something with you"
+```
 
 </div>
